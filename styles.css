@@ -111,6 +111,7 @@ img {
 }
 
 .hero-media {
+  display: none;
   position: absolute;
   inset: 96px 54px auto auto;
   width: min(42vw, 620px);
